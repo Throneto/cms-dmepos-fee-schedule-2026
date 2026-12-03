@@ -1,0 +1,902 @@
+quarter,hcpcs_code,equipment_name,category,modifier,state,non_rural_fee_usd,rural_fee_usd,est_20pct_coinsurance_nr_usd,cms_lcd,dmeatlas_lookup_url
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,AK,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,AL,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,AR,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,AZ,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,CA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,CO,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,CT,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,DC,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,DE,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,FL,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,GA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,HI,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,IA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,ID,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,IL,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,IN,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,KS,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,KY,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,LA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MD,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,ME,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MI,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MN,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MO,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MS,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,MT,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NC,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,ND,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NE,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NH,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NJ,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NM,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NV,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,NY,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,OH,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,OK,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,OR,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,PA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,PR,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,RI,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,SC,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,SD,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,TN,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,TX,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,UT,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,VA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,VI,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,VT,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,WA,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,WI,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,WV,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,A5500,"Diabetic Depth-Inlay Shoe (For Diabetics Only, Per Shoe)",TS,BASE,WY,90.63,,18.13,L33369,https://dmeatlas.com/hcpcs/a5500/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,AK,19.02,,3.80,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,AL,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,AR,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,AZ,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,CA,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,CO,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,CT,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,DC,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,DE,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,FL,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,GA,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,HI,20.35,,4.07,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,IA,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,ID,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,IL,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,IN,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,KS,8.12,,1.62,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,KY,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,LA,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MA,7.59,,1.52,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MD,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,ME,7.59,,1.52,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MI,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MN,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MO,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MS,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,MT,7.71,,1.54,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NC,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,ND,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NE,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NH,7.59,,1.52,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NJ,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NM,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NV,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,NY,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,OH,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,OK,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,OR,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,PA,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,PR,6.11,,1.22,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,RI,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,SC,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,SD,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,TN,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,TX,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,UT,7.17,,1.43,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,VA,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,VI,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,VT,7.59,,1.52,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,WA,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,WI,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,WV,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0100,"Cane (All Materials, Adjustable or Fixed)",IN,RR,WY,8.44,,1.69,L33733,https://dmeatlas.com/hcpcs/e0100/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,AK,13.96,,2.79,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,AL,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,AR,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,AZ,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,CA,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,CO,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,CT,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,DC,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,DE,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,FL,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,GA,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,HI,14.90,,2.98,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,IA,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,ID,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,IL,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,IN,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,KS,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,KY,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,LA,11.89,,2.38,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MA,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MD,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,ME,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MI,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MN,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MO,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MS,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,MT,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NC,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,ND,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NE,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NH,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NJ,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NM,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NV,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,NY,11.01,,2.20,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,OH,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,OK,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,OR,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,PA,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,PR,11.09,,2.22,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,RI,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,SC,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,SD,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,TN,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,TX,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,UT,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,VA,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,VI,11.01,,2.20,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,VT,10.38,,2.08,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,WA,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,WI,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,WV,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0114,"Underarm Crutches (Other Than Wood, Pair)",IN,RR,WY,12.21,,2.44,L33733,https://dmeatlas.com/hcpcs/e0114/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,AK,24.58,,4.92,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,AL,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,AR,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,AZ,5.97,16.50,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,CA,5.92,16.50,1.18,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,CO,5.75,16.50,1.15,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,CT,5.56,16.50,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,DC,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,DE,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,FL,6.09,16.50,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,GA,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,HI,26.08,,5.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,IA,5.95,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,ID,5.75,15.29,1.15,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,IL,6.03,16.50,1.21,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,IN,6.03,15.15,1.21,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,KS,5.95,16.01,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,KY,6.09,16.50,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,LA,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MA,5.56,14.51,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MD,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,ME,5.56,14.51,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MI,6.03,16.50,1.21,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MN,5.95,16.50,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MO,5.95,16.50,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MS,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,MT,5.75,16.50,1.15,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NC,6.09,16.50,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,ND,5.95,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NE,5.95,16.50,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NH,5.56,14.51,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NJ,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NM,5.97,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NV,5.92,16.50,1.18,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,NY,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,OH,6.03,15.86,1.21,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,OK,5.97,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,OR,5.92,16.50,1.18,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,PA,5.70,16.50,1.14,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,PR,14.92,,2.98,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,RI,5.56,14.51,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,SC,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,SD,5.95,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,TN,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,TX,5.97,14.51,1.19,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,UT,5.75,16.50,1.15,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,VA,6.09,14.51,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,VI,16.50,,3.30,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,VT,5.56,14.51,1.11,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,WA,5.92,14.52,1.18,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,WI,6.03,16.50,1.21,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,WV,6.09,16.50,1.22,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0143,Folding Wheeled Walker (Rollator) Without Seat,IN,RR,WY,5.75,16.50,1.15,L33791,https://dmeatlas.com/hcpcs/e0143/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,AK,27.32,,5.46,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,AL,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,AR,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,AZ,6.55,21.00,1.31,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,CA,6.32,21.00,1.26,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,CO,6.75,21.00,1.35,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,CT,6.01,21.00,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,DC,6.17,21.00,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,DE,6.17,21.00,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,FL,6.82,21.00,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,GA,6.82,20.17,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,HI,28.97,,5.79,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,IA,6.81,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,ID,6.75,18.40,1.35,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,IL,6.66,21.00,1.33,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,IN,6.66,21.00,1.33,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,KS,6.81,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,KY,6.82,19.21,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,LA,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MA,6.01,18.40,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MD,6.17,21.00,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,ME,6.01,21.00,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MI,6.66,21.00,1.33,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MN,6.81,21.00,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MO,6.81,21.00,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MS,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,MT,6.75,20.28,1.35,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NC,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,ND,6.81,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NE,6.81,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NH,6.01,21.00,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NJ,6.17,21.00,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NM,6.55,18.40,1.31,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NV,6.32,21.00,1.26,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,NY,6.17,18.40,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,OH,6.66,21.00,1.33,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,OK,6.55,18.40,1.31,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,OR,6.32,20.01,1.26,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,PA,6.17,21.00,1.23,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,PR,16.57,,3.31,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,RI,6.01,18.40,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,SC,6.82,18.40,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,SD,6.81,19.59,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,TN,6.82,18.95,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,TX,6.55,21.00,1.31,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,UT,6.75,21.00,1.35,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,VA,6.82,21.00,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,VI,18.40,,3.68,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,VT,6.01,21.00,1.20,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,WA,6.32,19.76,1.26,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,WI,6.66,21.00,1.33,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,WV,6.82,21.00,1.36,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0163,Stationary Commode Chair With Fixed Arms,IN,RR,WY,6.75,18.40,1.35,L33736,https://dmeatlas.com/hcpcs/e0163/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,AK,215.80,,43.16,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,AL,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,AR,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,AZ,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,CA,184.01,214.56,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,CO,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,CT,184.01,211.02,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,DC,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,DE,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,FL,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,GA,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,HI,224.39,,44.88,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,IA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,ID,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,IL,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,IN,184.01,211.44,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,KS,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,KY,184.01,201.09,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,LA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MD,184.01,211.51,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,ME,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MI,184.01,205.39,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MN,184.01,197.81,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MO,184.01,197.67,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MS,184.01,206.27,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,MT,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NC,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,ND,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NE,184.01,207.32,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NH,184.01,211.53,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NJ,184.01,210.00,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NM,184.01,206.04,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NV,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,NY,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,OH,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,OK,184.01,205.30,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,OR,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,PA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,PR,267.38,,53.48,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,RI,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,SC,184.01,196.36,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,SD,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,TN,184.01,202.45,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,TX,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,UT,184.01,212.72,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,VA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,VI,214.77,,42.95,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,VT,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,WA,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,WI,184.01,212.93,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,WV,184.01,201.48,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0265,Total Electric Hospital Bed,CR,RR,WY,184.01,214.77,36.80,L33820,https://dmeatlas.com/hcpcs/e0265/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,AK,226.66,,45.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,AL,133.94,219.43,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,AR,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,AZ,133.39,208.36,26.68,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,CA,132.96,225.75,26.59,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,CO,136.68,232.10,27.34,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,CT,135.49,221.73,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,DC,129.84,208.36,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,DE,129.84,208.36,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,FL,133.94,217.50,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,GA,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,HI,237.27,,47.45,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,IA,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,ID,136.68,232.10,27.34,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,IL,136.67,232.10,27.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,IN,136.67,232.10,27.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,KS,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,KY,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,LA,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MA,135.49,216.79,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MD,129.84,208.36,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,ME,135.49,220.97,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MI,136.67,208.36,27.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MN,135.67,210.27,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MO,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MS,133.94,217.01,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,MT,136.68,209.45,27.34,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NC,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,ND,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NE,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NH,135.49,215.58,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NJ,129.84,208.36,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NM,133.39,225.99,26.68,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NV,132.96,208.36,26.59,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,NY,129.84,232.10,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,OH,136.67,232.10,27.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,OK,133.39,232.10,26.68,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,OR,132.96,228.84,26.59,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,PA,129.84,208.36,25.97,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,PR,134.93,,26.99,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,RI,135.49,220.55,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,SC,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,SD,135.67,232.10,27.13,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,TN,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,TX,133.39,232.10,26.68,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,UT,136.68,226.71,27.34,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,VA,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,VI,231.46,,46.29,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,VT,135.49,216.30,27.10,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,WA,132.96,232.10,26.59,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,WI,136.67,230.87,27.33,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,WV,133.94,232.10,26.79,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0470,Respiratory Assist Device (BiPAP Without Backup Rate),CR,RR,WY,136.68,232.10,27.34,L33800,https://dmeatlas.com/hcpcs/e0470/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,AK,15.43,,3.09,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,AL,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,AR,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,AZ,7.15,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,CA,6.09,15.43,1.22,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,CO,7.16,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,CT,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,DC,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,DE,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,FL,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,GA,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,HI,15.43,,3.09,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,IA,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,ID,7.16,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,IL,7.71,15.43,1.54,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,IN,7.71,15.43,1.54,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,KS,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,KY,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,LA,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MA,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MD,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,ME,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MI,7.71,15.43,1.54,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MN,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MO,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MS,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,MT,7.16,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NC,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,ND,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NE,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NH,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NJ,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NM,7.15,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NV,6.09,15.43,1.22,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,NY,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,OH,7.71,15.43,1.54,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,OK,7.15,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,OR,6.09,15.43,1.22,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,PA,6.74,15.43,1.35,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,PR,15.02,,3.00,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,RI,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,SC,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,SD,7.35,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,TN,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,TX,7.15,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,UT,7.16,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,VA,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,VI,15.43,,3.09,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,VT,7.48,15.43,1.50,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,WA,6.09,15.43,1.22,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,WI,7.71,15.43,1.54,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,WV,7.36,15.43,1.47,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0570,Nebulizer With Compressor,CR,RR,WY,7.16,15.43,1.43,L33370,https://dmeatlas.com/hcpcs/e0570/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,AK,90.60,,18.12,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,AL,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,AR,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,AZ,60.33,,12.07,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,CA,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,CO,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,CT,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,DC,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,DE,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,FL,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,GA,58.03,,11.61,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,HI,96.87,,19.37,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,IA,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,ID,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,IL,57.09,,11.42,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,IN,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,KS,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,KY,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,LA,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MA,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MD,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,ME,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MI,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MN,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MO,60.10,,12.02,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MS,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,MT,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NC,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,ND,58.75,,11.75,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NE,58.83,,11.77,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NH,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NJ,62.74,,12.55,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NM,62.24,,12.45,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NV,61.75,,12.35,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,NY,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,OH,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,OK,56.50,,11.30,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,OR,56.89,,11.38,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,PA,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,PR,61.44,,12.29,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,RI,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,SC,58.03,,11.61,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,SD,63.98,,12.80,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,TN,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,TX,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,UT,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,VA,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,VI,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,VT,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,WA,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,WI,55.46,,11.09,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,WV,65.25,,13.05,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0600,Respiratory Suction Pump (Home Model),CR,RR,WY,63.75,,12.75,L33612,https://dmeatlas.com/hcpcs/e0600/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,AK,93.44,,18.69,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,AL,51.94,97.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,AR,51.94,86.69,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,AZ,50.91,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,CA,50.44,93.04,10.09,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,CO,50.90,88.53,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,CT,50.89,91.19,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,DC,50.04,94.64,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,DE,50.04,92.32,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,FL,51.94,86.69,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,GA,51.94,97.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,HI,97.97,,19.59,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,IA,50.70,97.02,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,ID,50.90,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,IL,52.65,97.02,10.53,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,IN,52.65,97.02,10.53,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,KS,50.70,97.02,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,KY,51.94,96.84,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,LA,51.94,86.69,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MA,50.89,87.95,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MD,50.04,97.02,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,ME,50.89,89.69,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MI,52.65,89.77,10.53,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MN,50.70,87.90,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MO,50.70,97.02,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MS,51.94,90.04,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,MT,50.90,86.69,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NC,51.94,97.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,ND,50.70,95.80,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NE,50.70,97.02,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NH,50.89,87.44,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NJ,50.04,89.86,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NM,50.91,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NV,50.44,97.02,10.09,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,NY,50.04,97.02,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,OH,52.65,97.02,10.53,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,OK,50.91,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,OR,50.44,97.02,10.09,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,PA,50.04,91.18,10.01,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,PR,100.22,,20.04,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,RI,50.89,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,SC,51.94,97.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,SD,50.70,97.02,10.14,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,TN,51.94,97.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,TX,50.91,91.52,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,UT,50.90,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,VA,51.94,91.49,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,VI,96.75,,19.35,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,VT,50.89,87.74,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,WA,50.44,97.02,10.09,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,WI,52.65,94.05,10.53,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,WV,51.94,95.02,10.39,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0601,Continuous Positive Airway Pressure (CPAP) Device,CR,RR,WY,50.90,97.02,10.18,L33718,https://dmeatlas.com/hcpcs/e0601/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,AK,43.13,,8.63,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,AL,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,AR,32.41,41.47,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,AZ,31.83,41.51,6.37,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,CA,31.95,41.51,6.39,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,CO,35.88,41.98,7.18,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,CT,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,DC,28.85,41.51,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,DE,28.85,41.51,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,FL,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,GA,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,HI,44.79,,8.96,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,IA,34.27,41.49,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,ID,35.88,41.98,7.18,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,IL,33.82,41.98,6.76,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,IN,33.82,40.63,6.76,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,KS,34.27,41.65,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,KY,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,LA,32.41,41.47,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MA,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MD,28.85,41.51,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,ME,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MI,33.82,41.51,6.76,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MN,34.27,41.98,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MO,34.27,41.98,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MS,32.41,41.51,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,MT,35.88,41.98,7.18,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NC,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,ND,34.27,41.98,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NE,34.27,41.47,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NH,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NJ,28.85,41.51,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NM,31.83,41.51,6.37,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NV,31.95,41.51,6.39,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,NY,28.85,41.38,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,OH,33.82,41.51,6.76,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,OK,31.83,41.51,6.37,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,OR,31.95,41.98,6.39,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,PA,28.85,41.51,5.77,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,PR,54.68,,10.94,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,RI,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,SC,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,SD,34.27,41.98,6.85,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,TN,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,TX,31.83,41.47,6.37,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,UT,35.88,41.98,7.18,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,VA,32.41,41.98,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,VI,42.77,,8.55,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,VT,31.32,41.98,6.26,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,WA,31.95,41.51,6.39,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,WI,33.82,41.51,6.76,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,WV,32.41,41.51,6.48,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0627,"Seat Lift Mechanism (Electric, Incorporated Into Furniture)",IN,RR,WY,35.88,41.98,7.18,L33801,https://dmeatlas.com/hcpcs/e0627/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,AK,104.06,,20.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,AL,74.07,107.23,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,AR,74.07,112.76,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,AZ,72.82,111.94,14.56,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,CA,68.78,103.44,13.76,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,CO,72.70,112.76,14.54,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,CT,72.45,102.64,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,DC,71.86,101.87,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,DE,71.86,112.76,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,FL,74.07,101.87,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,GA,74.07,105.60,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,HI,108.48,,21.70,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,IA,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,ID,72.70,110.98,14.54,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,IL,74.18,112.76,14.84,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,IN,74.18,112.26,14.84,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,KS,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,KY,74.07,105.87,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,LA,74.07,112.76,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MA,72.45,112.76,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MD,71.86,110.93,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,ME,72.45,112.76,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MI,74.18,110.29,14.84,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MN,74.71,102.87,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MO,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MS,74.07,101.87,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,MT,72.70,107.91,14.54,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NC,74.07,112.76,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,ND,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NE,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NH,72.45,105.78,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NJ,71.86,109.17,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NM,72.82,106.44,14.56,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NV,68.78,112.76,13.76,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,NY,71.86,112.76,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,OH,74.18,112.76,14.84,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,OK,72.82,112.76,14.56,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,OR,68.78,112.76,13.76,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,PA,71.86,112.76,14.37,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,PR,110.30,,22.06,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,RI,72.45,109.61,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,SC,74.07,103.92,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,SD,74.71,112.76,14.94,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,TN,74.07,112.76,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,TX,72.82,112.76,14.56,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,UT,72.70,112.76,14.54,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,VA,74.07,111.95,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,VI,112.76,,22.55,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,VT,72.45,108.76,14.49,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,WA,68.78,112.76,13.76,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,WI,74.18,101.87,14.84,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,WV,74.07,110.21,14.81,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0630,Hydraulic Patient Lift With Seat or Sling,CR,RR,WY,72.70,112.76,14.54,L33799,https://dmeatlas.com/hcpcs/e0630/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,AK,380.71,,76.14,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,AL,309.33,339.48,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,AR,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,AZ,309.33,329.83,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,CA,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,CO,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,CT,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,DC,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,DE,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,FL,309.33,327.43,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,GA,309.33,337.74,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,HI,396.36,,79.27,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,IA,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,ID,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,IL,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,IN,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,KS,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,KY,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,LA,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MA,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MD,309.33,338.42,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,ME,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MI,309.33,340.96,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MN,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MO,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MS,309.33,324.88,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,MT,309.33,326.15,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NC,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,ND,309.33,324.59,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NE,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NH,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NJ,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NM,309.33,321.49,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NV,309.33,334.05,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,NY,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,OH,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,OK,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,OR,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,PA,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,PR,376.01,,75.20,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,RI,309.33,319.45,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,SC,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,SD,309.33,339.75,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,TN,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,TX,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,UT,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,VA,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,VI,343.40,,68.68,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,VT,309.33,315.09,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,WA,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,WI,309.33,343.40,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,WV,309.33,332.14,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E0781,Ambulatory External Infusion Pump (Single or Multiple Channels),CR,RR,WY,309.33,339.20,61.87,L33794,https://dmeatlas.com/hcpcs/e0781/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,AK,177.16,,35.43,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,AL,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,AR,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,AZ,98.16,177.16,19.63,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,CA,94.56,177.16,18.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,CO,101.12,177.16,20.22,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,CT,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,DC,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,DE,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,FL,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,GA,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,HI,177.16,,35.43,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,IA,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,ID,101.12,177.16,20.22,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,IL,99.31,177.16,19.86,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,IN,99.31,177.16,19.86,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,KS,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,KY,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,LA,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MA,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MD,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,ME,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MI,99.31,177.16,19.86,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MN,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MO,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MS,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,MT,101.12,177.16,20.22,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NC,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,ND,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NE,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NH,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NJ,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NM,98.16,177.16,19.63,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NV,94.56,177.16,18.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,NY,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,OH,99.31,177.16,19.86,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,OK,98.16,177.16,19.63,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,OR,94.56,177.16,18.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,PA,96.39,177.16,19.28,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,PR,177.16,,35.43,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,RI,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,SC,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,SD,100.16,177.16,20.03,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,TN,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,TX,98.16,177.16,19.63,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,UT,101.12,177.16,20.22,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,VA,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,VI,177.16,,35.43,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,VT,99.53,177.16,19.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,WA,94.56,177.16,18.91,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,WI,99.31,177.16,19.86,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,WV,100.21,177.16,20.04,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E1390,Home Oxygen Concentrator (Single Delivery Port),OX,RR,WY,101.12,177.16,20.22,L33797,https://dmeatlas.com/hcpcs/e1390/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,AK,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,AL,27.67,,5.53,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,AR,29.85,,5.97,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,AZ,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,CA,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,CO,28.37,,5.67,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,CT,28.34,,5.67,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,DC,27.80,,5.56,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,DE,27.74,,5.55,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,FL,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,GA,28.40,,5.68,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,HI,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,IA,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,ID,29.21,,5.84,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,IL,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,IN,25.61,,5.12,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,KS,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,KY,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,LA,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MA,27.60,,5.52,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MD,28.15,,5.63,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,ME,27.60,,5.52,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MI,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MN,27.86,,5.57,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MO,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MS,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,MT,27.61,,5.52,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NC,28.62,,5.72,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,ND,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NE,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NH,27.60,,5.52,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NJ,27.95,,5.59,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NM,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NV,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,NY,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,OH,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,OK,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,OR,27.64,,5.53,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,PA,27.12,,5.42,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,PR,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,RI,29.29,,5.86,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,SC,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,SD,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,TN,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,TX,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,UT,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,VA,28.10,,5.62,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,VI,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,VT,27.60,,5.52,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,WA,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,WI,27.35,,5.47,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,WV,30.13,,6.03,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,E2103,Non-Adjunctive Continuous Glucose Monitor (CGM) Receiver,IN,RR,WY,29.60,,5.92,L33822,https://dmeatlas.com/hcpcs/e2103/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,AK,53.63,,10.73,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,AL,31.07,48.77,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,AR,31.07,53.64,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,AZ,28.52,53.22,5.70,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,CA,27.96,53.64,5.59,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,CO,27.78,53.64,5.56,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,CT,25.23,50.13,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,DC,26.42,53.64,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,DE,26.42,53.64,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,FL,31.07,48.77,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,GA,31.07,49.19,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,HI,53.63,,10.73,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,IA,28.87,53.64,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,ID,27.78,50.18,5.56,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,IL,29.59,53.64,5.92,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,IN,29.59,53.64,5.92,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,KS,28.87,53.64,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,KY,31.07,51.21,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,LA,31.07,53.63,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MA,25.23,53.64,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MD,26.42,53.64,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,ME,25.23,53.64,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MI,29.59,53.64,5.92,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MN,28.87,51.66,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MO,28.87,53.64,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MS,31.07,48.77,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,MT,27.78,52.56,5.56,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NC,31.07,48.77,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,ND,28.87,48.77,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NE,28.87,53.64,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NH,25.23,52.23,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NJ,26.42,53.08,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NM,28.52,49.92,5.70,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NV,27.96,53.54,5.59,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,NY,26.42,52.43,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,OH,29.59,53.64,5.92,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,OK,28.52,53.64,5.70,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,OR,27.96,53.64,5.59,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,PA,26.42,53.64,5.28,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,PR,53.63,,10.73,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,RI,25.23,53.64,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,SC,31.07,52.23,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,SD,28.87,53.64,5.77,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,TN,31.07,48.77,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,TX,28.52,53.64,5.70,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,UT,27.78,53.64,5.56,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,VA,31.07,53.64,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,VI,52.43,,10.49,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,VT,25.23,48.77,5.05,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,WA,27.96,53.64,5.59,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,WI,29.59,53.51,5.92,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,WV,31.07,53.64,6.21,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0001,Standard Manual Wheelchair,CR,RR,WY,27.78,48.77,5.56,L33788,https://dmeatlas.com/hcpcs/k0001/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,AK,124.09,,24.82,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,AL,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,AR,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,AZ,52.68,124.20,10.54,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,CA,51.77,109.91,10.35,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,CO,50.22,109.91,10.04,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,CT,48.76,110.22,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,DC,48.55,116.85,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,DE,48.55,109.91,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,FL,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,GA,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,HI,163.93,,32.79,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,IA,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,ID,50.22,124.20,10.04,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,IL,52.23,124.20,10.45,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,IN,52.23,124.20,10.45,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,KS,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,KY,57.95,121.93,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,LA,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MA,48.76,124.20,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MD,48.55,109.91,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,ME,48.76,124.20,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MI,52.23,119.89,10.45,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MN,53.13,109.91,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MO,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MS,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,MT,50.22,124.20,10.04,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NC,57.95,117.65,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,ND,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NE,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NH,48.76,120.06,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NJ,48.55,110.29,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NM,52.68,124.20,10.54,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NV,51.77,124.20,10.35,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,NY,48.55,124.20,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,OH,52.23,109.91,10.45,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,OK,52.68,124.20,10.54,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,OR,51.77,109.91,10.35,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,PA,48.55,120.48,9.71,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,PR,159.23,,31.85,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,RI,48.76,124.20,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,SC,57.95,124.20,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,SD,53.13,124.20,10.63,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,TN,57.95,124.20,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,TX,52.68,124.20,10.54,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,UT,50.22,124.20,10.04,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,VA,57.95,109.91,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,VI,124.20,,24.84,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,VT,48.76,124.20,9.75,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,WA,51.77,124.20,10.35,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,WI,52.23,123.42,10.45,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,WV,57.95,116.68,11.59,L33788,https://dmeatlas.com/hcpcs/k0004/
+2026-Q4,K0004,High Strength Lightweight Manual Wheelchair,CR,RR,WY,50.22,124.20,10.04,L33788,https://dmeatlas.com/hcpcs/k0004/
